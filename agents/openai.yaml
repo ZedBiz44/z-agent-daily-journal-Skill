@@ -1,0 +1,4 @@
+interface:
+  display_name: "Z Agent Daily Journal"
+  short_description: "Update and verify one daily Notion journal entry"
+  default_prompt: "Use $z-agent-daily-journal to record today's work and verify the saved entry."
